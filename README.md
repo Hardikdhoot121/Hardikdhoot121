@@ -64,15 +64,14 @@ currently:
 </td>
 <td width="50%">
 
+### 🧠 MultiRAG DocMind AI
+`Python` `LangChain` `Gemini` `Pinecone` `Streamlit`
 
-### 🎪 CBP MNIT : Event Website
-`React.js` `Node.js` `REST API` `UI/UX`
+- Multi-modal RAG pipeline supporting PDFs & scanned images via Gemini Vision
+- Unified vector search using Pinecone + `text-embedding-004` with context-bounded answers
+- Session-based file caching, API rate-limit batching & exponential retry handling
 
-- Developed official college event platform with optimized, responsive UI/UX
-- Handled **150+ real-time registrations** with smooth transaction flow
-- Integrated secure payment gateways and robust registration workflows
-
-[![Live](https://img.shields.io/badge/Live-Demo-000000?style=flat&logo=vercel)](https://www.cbpmnit.in/)
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat&logo=github)](https://github.com/Hardikdhoot121/MultiRag-DocMind_AI) [![Live](https://img.shields.io/badge/Live-Demo-000000?style=flat&logo=streamlit)](https://multirag-docmind-ai.streamlit.app)
 
 </td>
 </tr>
@@ -91,14 +90,43 @@ currently:
 </td>
 <td width="50%">
 
-### 🧠 MultiRAG DocMind AI
-`Python` `LangChain` `Gemini` `Pinecone` `Streamlit`
 
-- Multi-modal RAG pipeline supporting PDFs & scanned images via Gemini Vision
-- Unified vector search using Pinecone + `text-embedding-004` with context-bounded answers
-- Session-based file caching, API rate-limit batching & exponential retry handling
+### 🎪 CBP MNIT : Event Website
+`React.js` `Node.js` `REST API` `UI/UX`
 
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat&logo=github)](https://github.com/Hardikdhoot121/MultiRag-DocMind_AI) [![Live](https://img.shields.io/badge/Live-Demo-000000?style=flat&logo=streamlit)](https://multirag-docmind-ai.streamlit.app)
+- Developed official college event platform with optimized, responsive UI/UX
+- Handled **150+ real-time registrations** with smooth transaction flow
+- Integrated secure payment gateways and robust registration workflows
+
+[![Live](https://img.shields.io/badge/Live-Demo-000000?style=flat&logo=vercel)](https://www.cbpmnit.in/)
+
+</td>
+
+</tr>
+
+<tr>
+<td width="50%">
+
+### ⚗️ ChemGuard AI : SWTU Fault Diagnosis
+`Python` `Scikit-Learn` `Pandas` `Matplotlib` `Streamlit`
+
+- Built a **7-class process fault classifier** on **60,044 Aspen Plus Dynamics samples** (26 dynamic features across 13 plant tags at `t-1` & `t`).
+- Benchmarked Decision Tree (**89.02%**) vs. 100-tree Random Forest (**94.42% accuracy**), identifying `ACG1P`, `SW5F`, and `C2SL` as key fault predictors.
+- Deployed via a **Streamlit** dashboard with `@st.cache_resource`, batch CSV upload & real-time fault distribution plots.
+
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat&logo=github)](https://github.com/Hardikdhoot121/SWTU-Fault-Diagnosis-ML)
+
+</td>
+<td width="50%">
+
+### 🧟 Zombie Frontier 3D: Browser Wave-Survival FPS
+`Three.js` `Vite` `JavaScript (ES6+)` `Web Audio API` `CrazyGames SDK v3`
+
+- Modular 3D FPS engine with clamped `deltaTime` physics, wall-first raycast combat, & pooled FX (~0.6 MB bundle)
+- 3 procedural biomes, 5 progressive weapons with scoped ADS, & 5 unique Titan bosses with terrain-conforming auras
+- Cross-device input with Pointer Lock on desktop, multi-touch joystick/aim on mobile, & live Vercel Web Analytics
+
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat&logo=github)](https://github.com/Hardikdhoot121/zombie-frontier-3d) [![Live](https://img.shields.io/badge/Live-Demo-000000?style=flat&logo=vercel)](https://zombie-frontier-3d-mauve.vercel.app/)
 
 </td>
 </tr>
@@ -108,7 +136,7 @@ currently:
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,python,js,mysql,bash,react,express,flask,tailwind,git,vscode,&perline=8" />
+    <img src="https://skillicons.dev/icons?i=cpp,python,js,mysql,bash,react,express,flask,tailwind,git,github,docker,postman,vscode&perline=8" />
   </a>
 </p>
 
